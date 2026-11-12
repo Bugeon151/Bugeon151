@@ -3,9 +3,6 @@
 CTO & co-founder at **[Team PJ](https://team-pj-lab.github.io/)**.
 I build AI agents that run on your own machine, check their own work, and roll back when they're wrong.
 
-**Now** — Building [Interlock](https://team-pj-lab.github.io/apps/), which lets many AI coding agents (Claude Code, Codex, Cursor) work on one codebase without breaking each other's work. I lead engineering: code, architecture and security.
-
-**Why** — Most AI products stop at the API call. The hard part is everything after it: execution, verification and safety. That's the part I work on.
 
 **Background**
 - Competitive programmer. solved.ac AC rating **2,934**, rank **#67** (top 0.11%), 1,248 problems solved ([screenshot](https://team-pj-lab.github.io/assets/founders/bugeon-solvedac.jpg)).
