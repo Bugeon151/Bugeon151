@@ -1,20 +1,27 @@
 # Bugeon Park
 
-CTO & co-founder at **[Team PJ](https://team-pj-lab.github.io/)**.
-I build AI agents that run on your own machine, check their own work, and roll back when they're wrong.
+Co-founder & CTO at **[Team PJ](https://team-pj-lab.github.io/)**.
 
+**I build AI you can verify.** Systems that check whether an AI agent, a model or a data pipeline got it right, and catch it with evidence when it didn't.
+
+**What that looks like**
+- **Portwright** (Team PJ) — AI backports of upstream Linux security fixes into aging SoC-vendor BSP kernels, shipped with validation results and evidence for the EU Cyber Resilience Act.
+- **Interlock** (Team PJ) — lets many AI coding agents work on one codebase without breaking each other's work.
+- [TRICKMALL](https://github.com/Bugeon151/nuga-sokna) — a person and an AI shopping agent take on the same deceptive store to measure who gets fooled. Grand Prize, 2026 K-AWARDS student competition (high school division).
+- [NEAR-ZERO X](https://github.com/Bugeon151/The-3rd-Future-Convergence-Talent-Discovery-Software-Challenge) — a perceive → predict → prevent → verify loop that stops accidents for industrial mobile robots before they happen. Gyeongsan Mayor's Award (3rd place), 3rd Future Convergence Talent Software Challenge (high school division).
+- [MobiLens](https://github.com/Bugeon151/seongnamXKAIST) — finds where mobility-impaired residents lack access to care from public data and compares alternatives on the same KPIs; the system shows the evidence, people decide. 7th of 200 teams and Encouragement Award, 2nd Seongnam × KAIST AI Competition.
+- [fintech-ledger-core](https://github.com/Bugeon151/fintech-ledger-core) — a double-entry ledger with idempotent APIs, a transactional outbox and daily reconciliation.
+- [Q-Bench](https://github.com/Bugeon151/Q-BENCH) — measures what each quantization level costs local LLM inference on Apple M5.
 
 **Background**
 - Competitive programmer. solved.ac AC rating **2,934**, rank **#67** (top 0.11%), 1,248 problems solved ([screenshot](https://team-pj-lab.github.io/assets/founders/bugeon-solvedac.jpg)).
-- 2026: 7th place and Encouragement Award, student division, 2nd Seongnam × KAIST AI Competition, with [MobiLens](https://github.com/Bugeon151/seongnamXKAIST).
-- 2026: High-school finalist, 3rd Future Convergence Talent Software Challenge, co-hosted by Korea's Ministry of Science and ICT.
 - Studying AI systems, mechanical engineering and algorithms.
 - I ship with tests, benchmarks and reproducible builds by default.
 
-**Languages** — Python · TypeScript · JavaScript · Java · Rust · Go · C/C++ · Swift · SQL · HTML/CSS · Bash · PowerShell
+**Languages** — Python · TypeScript · JavaScript · Java · Rust · Dart · Solidity · C/C++ · SQL · HTML/CSS · Bash
 
-**Stack** — local LLMs · agent runtimes · Flutter · PostgreSQL · Linux
+**Stack** — PyTorch · llama.cpp · FastAPI · Spring Boot · Kafka · PostgreSQL · Next.js · Flutter · Playwright · Docker · Linux
 
-**Talk to me about** — local-first AI, agent runtimes, competitive programming, starting a company.
+**Talk to me about** — AI verification and evals, agent reliability, local-first AI, competitive programming, starting a company.
 
-**Reach me** — bugeon.pk@gmail.com · [bugeon151.github.io/portfolio](https://bugeon151.github.io/portfolio/) · [@bugeon.dev](https://www.instagram.com/bugeon.dev/)
+**Reach me** — bugeon.pk@gmail.com · [bugeon151.github.io/portfolio](https://bugeon151.github.io/portfolio/) · [@bugeon.pk](https://www.instagram.com/bugeon.pk/)
