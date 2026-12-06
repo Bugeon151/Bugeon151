@@ -7,6 +7,7 @@ Co-founder & CTO at **[Team PJ](https://team-pj-lab.github.io/)**.
 **What that looks like**
 - **Portwright** (Team PJ) — AI backports of upstream Linux security fixes into aging SoC-vendor BSP kernels, shipped with validation results and evidence for the EU Cyber Resilience Act.
 - **Interlock** (Team PJ) — lets many AI coding agents work on one codebase without breaking each other's work.
+- [WonWay](https://github.com/TEAM-PJ-LAB/hsk-horizon-hackathon-2026-wonway) (Team PJ) — AI agents settle a cross-border invoice on their own: USD in through HSP, KRW out from an AI FX desk whose risk limits are enforced on HSK Chain; contracts live on mainnet. Finalist, HSK Chain Horizon Hackathon · Seoul.
 - [TRICKMALL](https://github.com/Bugeon151/nuga-sokna) — a person and an AI shopping agent take on the same deceptive store to measure who gets fooled. Grand Prize, 2026 K-AWARDS student competition (high school division).
 - [NEAR-ZERO X](https://github.com/Bugeon151/The-3rd-Future-Convergence-Talent-Discovery-Software-Challenge) — a perceive → predict → prevent → verify loop that stops accidents for industrial mobile robots before they happen. Gyeongsan Mayor's Award (3rd place), 3rd Future Convergence Talent Software Challenge (high school division).
 - [MobiLens](https://github.com/Bugeon151/seongnamXKAIST) — finds where mobility-impaired residents lack access to care from public data and compares alternatives on the same KPIs; the system shows the evidence, people decide. 7th of 200 teams and Encouragement Award, 2nd Seongnam × KAIST AI Competition.
