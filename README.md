@@ -1,14 +1,13 @@
-# Bugeon Park
+# Hi, I'm Bugeon Park
 
-**I build AI you can verify.** Co-founder & CTO at [Team PJ](https://team-pj-lab.github.io/).
+I'm an engineer from Busan, Korea. I wrote my first Python program when I was seven and haven't stopped since.
 
-- **[Portwright](https://team-pj-lab.github.io/portwright-site/)** — AI ports upstream Linux security fixes into aging vendor kernels, with evidence they hold.
-- **Interlock** — many AI coding agents on one codebase, without breaking each other's work.
-- **[WonWay](https://github.com/TEAM-PJ-LAB/hsk-horizon-hackathon-2026-wonway)** — AI agents settle a cross-border invoice on HSK Chain mainnet. Finalist, HSK Chain Horizon Hackathon Seoul.
-- **[TRICKMALL](https://github.com/Bugeon151/nuga-sokna)** — a person and an AI shopping agent face the same deceptive store. Grand Prize, K-AWARDS 2026.
+Today I'm co-founder and CTO of [Team PJ](https://team-pj-lab.github.io/). I build AI you can verify: systems that check whether an AI got it right, and show the evidence when it didn't.
 
-**Also** — 3rd place, Future Convergence SW Challenge ([NEAR-ZERO X](https://github.com/Bugeon151/The-3rd-Future-Convergence-Talent-Discovery-Software-Challenge)) · Gold, CSC Winter Sparkathon ([Say It Back](https://github.com/Bugeon151/say-it-back)) · 7th of 200, Seongnam × KAIST AI ([MobiLens](https://github.com/Bugeon151/seongnamXKAIST)) · solved.ac rank #67, top 0.11% ([proof](https://team-pj-lab.github.io/assets/founders/bugeon-solvedac.jpg))
+Before Team PJ, I was the part-time CTO of an early-stage startup, where I led ten developers to an MVP.
 
-**Stack** — Python · TypeScript · Rust · Java · PyTorch · llama.cpp · FastAPI · Next.js · Docker
+I love competitive programming. On solved.ac I reached rank #67, the top 0.11% ([proof](https://team-pj-lab.github.io/assets/founders/bugeon-solvedac.jpg)). Away from the keyboard I practice kendo and lift.
+
+One day I want to build a school where no student has to give up on what they want to do because of money.
 
 bugeon.pk@gmail.com · [Portfolio](https://bugeon151.github.io/portfolio/) · [Instagram](https://www.instagram.com/bugeon.pk/)
